@@ -1,0 +1,105 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(203, 113, 211);
+}
+header{
+    height: 45px;
+    line-height: 45px;
+    background-color: rgb(98, 170, 164);
+    display: flex;
+    justify-content: space-between; 
+    text-align: center;
+}
+.logo{
+    padding-left: 10%;
+    float: left;
+}
+.nav{
+    float: right;
+    padding-right: 29px;
+    
+}
+.block{
+    display: flex;
+}
+.box{
+    height: 80px;
+    width: 29%;
+    margin-top: 10px;
+    line-height: 70px;
+    margin-left: 13px;
+    text-align: center;
+    background-color: lightpink;
+    margin-right: 13px;
+}
+.block .box1 ,.block .box6 ,.block .box11 , .block .box16{
+ height: 80px;
+    width: 29%;
+    margin-top: 10px;
+    line-height: 80px;
+    margin-left: 13px;
+    text-align: center;
+    background-color: black;
+    margin-right: 13px;
+color: aqua;
+}
+
+.block .box4 ,.block .box7 ,.block .box10 , .block .box13{
+ height: 80px;
+    width: 29%;
+    margin-top: 10px;
+    line-height: 80px;
+    margin-left: 13px;
+    text-align: center;
+    background-color: rgb(214, 110, 24);
+    margin-right: 13px;
+color: black;
+}
+.block .box9 ,.block .box12 ,.block .box14 , .block .box15{
+ height: 80px;
+    width: 29%;
+    margin-top: 10px;
+    line-height: 80px;
+    margin-left: 13px;
+    text-align: center;
+    background-color: rgb(74, 198, 207);
+    margin-right: 13px;
+color: black;}
+.block2{
+    display: flex;
+}
+.blocks{
+    height: 145px;
+    width: 40% ;
+    line-height: 145px;
+    text-align: center;
+    /* margin-top: auto; */
+    background-color: rgb(224, 35, 129) ;
+    margin-top: 15px;
+    margin-left: 5px; 
+    margin-right: 5px;
+}
+.block2 .blocks2{
+    height: 145px;
+    width: 40% ;
+    line-height: 145px;
+    text-align: center;
+    /* margin-top: auto; */
+    background-color: rgb(115, 235, 17) ;
+    margin-top: 15px;
+    color: black;
+    margin-left: 5px; 
+    margin-right: 5px;}
+footer{
+    height: 50px;
+    margin-top: 10px;
+    background-color: black;
+    line-height: 47px;
+    text-align: center;
+    color: white;
+}
